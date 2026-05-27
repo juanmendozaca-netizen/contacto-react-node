@@ -1,0 +1,18 @@
+[
+  {
+    "id": "e96aaeb1-51ff-4202-850c-f50e6514ea89",
+    "nombre": "Juan José",
+    "telefono": "943536373",
+    "correo": "juan@gmail.com",
+    "notas": "trabajo",
+    "creadoEn": "2026-05-27T02:51:12.958Z"
+  },
+  {
+    "id": "07ab072e-ecb2-4e17-b2b5-ea3d160412ef",
+    "nombre": "Juan Carlos",
+    "telefono": "967794545",
+    "correo": "carlos@gmail.com",
+    "notas": "Instituto",
+    "creadoEn": "2026-05-27T02:52:03.614Z"
+  }
+]
